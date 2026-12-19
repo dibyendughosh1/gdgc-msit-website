@@ -1,0 +1,72 @@
+{
+  "social": {
+    "linkedin": "https://www.linkedin.com/company/google-developer-group-on-campus-msit",
+    "instagram": "https://www.instagram.com/gdgc_msit",
+    "x": "https://x.com/gdg_msit",
+    "facebook": "https://www.facebook.com/GDSCMSITKol"
+  },
+  "stats": [
+    { "value": 1000, "suffix": "+", "label": "Community members" },
+    { "value": 20, "suffix": "+", "label": "Events conducted" },
+    { "value": 30, "suffix": "+", "label": "Team members" },
+    { "value": 6, "suffix": "", "label": "Learning domains" }
+  ],
+  "domains": [
+    { "name": "Web Development", "color": "blue", "icon": "web", "blurb": "HTML, CSS, JavaScript, Angular, Firebase and the modern web platform. Ship real products, not tutorials.", "tags": ["Angular", "Firebase", "Web APIs"] },
+    { "name": "App Development", "color": "green", "icon": "app", "blurb": "Cross-platform apps with Flutter and Kotlin. From a blank screen to the Play Store.", "tags": ["Flutter", "Kotlin", "Android"] },
+    { "name": "AI / Machine Learning", "color": "red", "icon": "ai", "blurb": "TensorFlow, Gemini and applied ML. Learn to build models and put them to work on real problems.", "tags": ["TensorFlow", "Gemini", "Vertex AI"] },
+    { "name": "Cloud & DevOps", "color": "yellow", "icon": "cloud", "blurb": "Google Cloud, containers and deployment pipelines. Make things run reliably at scale.", "tags": ["Google Cloud", "Docker", "CI/CD"] },
+    { "name": "UI/UX Design", "color": "blue", "icon": "design", "blurb": "Research, wireframes, prototypes and Material Design. Make technology feel human.", "tags": ["Figma", "Material", "Prototyping"] },
+    { "name": "Content & Outreach", "color": "green", "icon": "content", "blurb": "Writing, social media, photography and partnerships. The voice and the face of the chapter.", "tags": ["Writing", "Social", "Partnerships"] }
+  ],
+  "formats": [
+    { "kind": "Learn", "title": "Study Jams & Workshops", "text": "Hands-on, follow-along sessions on Google technologies, led by seniors and invited speakers.", "color": "blue" },
+    { "kind": "Prepare", "title": "Tech Winter Break", "text": "A guided programme that helps members get ready for the Google Solution Challenge.", "color": "red" },
+    { "kind": "Build", "title": "Solution Challenge Sprints", "text": "Teams pick a real-world problem, prototype a solution and iterate with mentor feedback.", "color": "yellow" },
+    { "kind": "Compete", "title": "Hack Nights & Contests", "text": "Time-boxed build events that turn ideas into working demos, and strangers into teams.", "color": "green" },
+    { "kind": "Listen", "title": "Speaker Sessions", "text": "Engineers, designers and founders share how they work and how they got there.", "color": "blue" },
+    { "kind": "Share", "title": "Demo Days", "text": "Members present what they built to the whole community. Every project gets an audience.", "color": "red" }
+  ],
+  "journey": [
+    { "when": "Month 1", "title": "Join & orient", "text": "Register, meet the team, pick your domain." },
+    { "when": "Months 2–4", "title": "Learn together", "text": "Domain tracks, study jams and weekly check-ins." },
+    { "when": "Months 5–8", "title": "Build in teams", "text": "Cross-domain squads work on real projects." },
+    { "when": "Months 9–12", "title": "Ship & lead", "text": "Demo days, contests and a path to the core team." }
+  ],
+  "achievements": [
+    { "title": "A 1000+ strong community", "text": "Students across departments learning Google technologies side by side." },
+    { "title": "20+ events conducted", "text": "Workshops, sessions and challenges run by students, for students." },
+    { "title": "Solution Challenge readiness", "text": "Tech Winter Break equips members to take on the Google Solution Challenge." },
+    { "title": "A two-tier leadership pipeline", "text": "2nd-year junior team members grow into the 3rd-year core team." }
+  ],
+  "team": {
+    "structure": [
+      { "name": "Junior Team", "who": "2nd-year students", "text": "Learn the ropes, contribute to events and projects, and grow into leadership." },
+      { "name": "Core Team", "who": "3rd-year students", "text": "Plan the year, mentor juniors, run events and represent the chapter." }
+    ],
+    "roles": [
+      { "role": "Chapter Lead", "domain": "Vision & direction", "color": "blue", "name": "", "photo": "" },
+      { "role": "Technical Lead", "domain": "Web, App, AI, Cloud", "color": "green", "name": "", "photo": "" },
+      { "role": "Design Lead", "domain": "UI/UX & brand", "color": "red", "name": "", "photo": "" },
+      { "role": "Content Lead", "domain": "Writing & media", "color": "yellow", "name": "", "photo": "" },
+      { "role": "Outreach Lead", "domain": "Partnerships & PR", "color": "blue", "name": "", "photo": "" },
+      { "role": "Operations Lead", "domain": "Events & logistics", "color": "green", "name": "", "photo": "" }
+    ]
+  },
+  "perks": [
+    { "title": "Real projects", "text": "Build things people actually use, with a team and a deadline." },
+    { "title": "Mentorship", "text": "Learn directly from seniors who walked the same path last year." },
+    { "title": "Google ecosystem", "text": "Access to Google Developer programmes, tools and learning resources." },
+    { "title": "A network", "text": "Developers, designers and writers across departments and batches." },
+    { "title": "Leadership", "text": "Run an event, lead a domain, grow into the core team." },
+    { "title": "Portfolio proof", "text": "Leave college with shipped work and demos you can show." }
+  ],
+  "faq": [
+    { "q": "What is GDGC?", "a": "Google Developer Groups on Campus is a Google programme for university students. Our chapter at Meghnad Saha Institute of Technology, Kolkata, runs workshops, projects and events around Google technologies." },
+    { "q": "Who can join?", "a": "Membership is typically for 2nd- and 3rd-year students. 2nd years join the junior team and 3rd years form the core team. Register on this page and the team will take it from there." },
+    { "q": "Do I need prior experience?", "a": "No. We welcome developers, designers and writers at every level. Curiosity and consistency matter more than what you already know." },
+    { "q": "Which domain should I pick?", "a": "Pick the one you are most curious about today. It is just your starting track. Many members work across domains on projects." },
+    { "q": "Is there a fee?", "a": "Registering on this site does not cost anything." },
+    { "q": "How do I get in touch?", "a": "Message us on LinkedIn, Instagram or X using the links in the footer." }
+  ]
+}

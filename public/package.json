@@ -1,0 +1,9 @@
+{
+  "name": "gdgc-msit-landing",
+  "version": "1.0.0",
+  "description": "GDGC MSIT landing page with member registration, login and admin dashboard (SQLite)",
+  "main": "server.js",
+  "scripts": { "start": "node --no-warnings server.js", "test": "node --no-warnings test.js" },
+  "engines": { "node": ">=22.5" },
+  "license": "MIT"
+}
