@@ -278,3 +278,22 @@ footer{padding:56px 0 36px;border-top:1px solid var(--line)}
 .toast{position:fixed;left:50%;bottom:28px;translate:-50% 30px;background:var(--ink);color:var(--bg);padding:13px 22px;border-radius:999px;z-index:200;opacity:0;transition:.35s var(--ease);font-weight:500;pointer-events:none;max-width:calc(100% - 32px)}
 .toast.show{opacity:1;translate:-50% 0}
 @media(max-width:560px){.form,.profile-grid{grid-template-columns:1fr}.modal-head{padding:24px 20px 0}.modal-body{padding:14px 20px 26px}.modal{border-radius:22px}}
+
+/* Designer Credit */
+.legal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.legal span:nth-child(2) {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.legal span:nth-child(2) strong {
+  font-weight: 600;
+  color: var(--text);
+}
