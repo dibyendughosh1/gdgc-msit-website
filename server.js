@@ -124,7 +124,8 @@ setInterval(() => db.prepare('DELETE FROM sessions WHERE expires_at < ?').run(Da
 /* ---------- rate limiting (in memory) ---------- */
 const hits = new Map();
 function limited(req, key, max, windowMs) {
-  const k = `${key}:${req.socket.remoteAddress}`;
+  const ip = (req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress;
+const k = `${key}:${ip}`;
   const now = Date.now();
   const arr = (hits.get(k) || []).filter((t) => now - t < windowMs);
   arr.push(now); hits.set(k, arr);
